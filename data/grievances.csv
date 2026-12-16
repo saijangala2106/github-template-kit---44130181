@@ -1,0 +1,161 @@
+grievance_id,ward,submitted_on,language,complaint_text,status
+GRV0001,8,2026-01-04,English,The road surface is damaged and needs repair.,Open
+GRV0002,15,2026-01-07,Tamil,கட்டுமானக் கழிவுகள் சாலையில் கொட்டப்பட்டுள்ளன.,Closed
+GRV0003,22,2026-01-10,Hindi,क्षतिग्रस्त सड़क की मरम्मत की जाए।,Closed
+GRV0004,29,2026-01-13,English,Construction debris has been left on the road.,Open
+GRV0005,36,2026-01-16,Tamil,சாலையோர குப்பைகளால் துர்நாற்றம் வீசுகிறது.,Open
+GRV0006,43,2026-01-19,Hindi,निर्माण का मलबा सड़क पर छोड़ दिया गया है।,Closed
+GRV0007,50,2026-01-22,English,Roadside waste is causing a bad smell.,Closed
+GRV0008,7,2026-01-25,Tamil,பூங்காவில் குடிநீர் வசதி இல்லை.,Open
+GRV0009,14,2026-01-28,Hindi,सड़क किनारे कचरे से दुर्गंध आ रही है।,Open
+GRV0010,21,2026-01-31,English,There is no drinking water at the public park.,Closed
+GRV0011,28,2026-02-03,Tamil,பொதுக் குழாயில் தொடர்ந்து தண்ணீர் கசிகிறது.,Closed
+GRV0012,35,2026-02-06,Hindi,सार्वजनिक पार्क में पीने का पानी उपलब्ध नहीं है।,Open
+GRV0013,42,2026-02-09,English,The public tap is leaking continuously.,Open
+GRV0014,49,2026-02-12,Tamil,பொது கழிப்பறை சுத்தமாக இல்லை.,Closed
+GRV0015,6,2026-02-15,Hindi,सार्वजनिक नल से लगातार पानी रिस रहा है।,Closed
+GRV0016,13,2026-02-18,English,The public toilet is not clean.,Open
+GRV0017,20,2026-02-21,Tamil,கழிவுநீர் சாலையில் வழிந்து ஓடுகிறது.,Open
+GRV0018,27,2026-02-24,Hindi,सार्वजनिक शौचालय साफ नहीं है।,Closed
+GRV0019,34,2026-02-27,English,Drainage water is overflowing onto the road.,Closed
+GRV0020,41,2026-03-02,Tamil,மரக்கிளை நடைபாதையை மறித்துள்ளது.,Open
+GRV0021,48,2026-03-05,Hindi,नाली का पानी सड़क पर बह रहा है।,Open
+GRV0022,5,2026-03-08,English,A tree branch is blocking the footpath.,Closed
+GRV0023,12,2026-03-11,Tamil,எங்கள் பகுதியில் குடிநீர் விநியோகம் சீராக இல்லை.,Closed
+GRV0024,19,2026-03-14,Hindi,पेड़ की एक शाखा फुटपाथ को रोक रही है।,Open
+GRV0025,26,2026-03-17,English,Water supply is irregular in our area.,Open
+GRV0026,33,2026-03-20,Tamil,சிறிதளவு மழை பெய்தாலும் தெருவில் தண்ணீர் தேங்குகிறது.,Closed
+GRV0027,40,2026-03-23,Hindi,हमारे इलाके में पानी की आपूर्ति नियमित नहीं है।,Closed
+GRV0028,47,2026-03-26,English,The street is flooded after a small amount of rain.,Open
+GRV0029,4,2026-03-29,Tamil,பேருந்து நிறுத்தம் அருகே சாலையில் பெரிய பள்ளம் உள்ளது.,Open
+GRV0030,11,2026-04-01,Hindi,थोड़ी बारिश में ही सड़क पर पानी भर जाता है।,Closed
+GRV0031,18,2026-04-04,English,There is a large pothole near the bus stop.,Closed
+GRV0032,25,2026-04-07,Tamil,பள்ளி அருகே தெருநாய்களால் சிரமம் ஏற்படுகிறது.,Open
+GRV0033,32,2026-04-10,Hindi,बस स्टॉप के पास सड़क पर बड़ा गड्ढा है।,Open
+GRV0034,39,2026-04-13,English,Stray dogs are creating problems near the school.,Closed
+GRV0035,46,2026-04-16,Tamil,கடந்த மூன்று நாட்களாக குப்பைகள் அகற்றப்படவில்லை.,Closed
+GRV0036,3,2026-04-19,Hindi,स्कूल के पास आवारा कुत्तों से परेशानी हो रही है।,Open
+GRV0037,10,2026-04-22,English,Garbage has not been collected for three days.,Open
+GRV0038,17,2026-04-25,Tamil,உடைந்த நடைபாதையை சீரமைக்கவும்.,Closed
+GRV0039,24,2026-04-28,Hindi,तीन दिनों से कचरा नहीं उठाया गया है।,Closed
+GRV0040,31,2026-05-01,English,Please repair the broken footpath.,Open
+GRV0041,38,2026-05-04,Tamil,எங்கள் தெருவில் தெருவிளக்குகள் வேலை செய்யவில்லை.,Open
+GRV0042,45,2026-05-07,Hindi,टूटे हुए फुटपाथ की मरम्मत करें।,Closed
+GRV0043,2,2026-05-10,English,Street lights are not working in our street.,Closed
+GRV0044,9,2026-05-13,Tamil,சேதமடைந்த சாலையை சரிசெய்ய வேண்டும்.,Open
+GRV0045,16,2026-05-16,Hindi,हमारी गली की स्ट्रीट लाइटें काम नहीं कर रही हैं।,Open
+GRV0046,23,2026-05-19,English,The road surface is damaged and needs repair.,Closed
+GRV0047,30,2026-05-22,Tamil,கட்டுமானக் கழிவுகள் சாலையில் கொட்டப்பட்டுள்ளன.,Closed
+GRV0048,37,2026-05-25,Hindi,क्षतिग्रस्त सड़क की मरम्मत की जाए।,Open
+GRV0049,44,2026-05-28,English,Construction debris has been left on the road.,Open
+GRV0050,1,2026-05-31,Tamil,சாலையோர குப்பைகளால் துர்நாற்றம் வீசுகிறது.,Closed
+GRV0051,8,2026-06-03,Hindi,निर्माण का मलबा सड़क पर छोड़ दिया गया है।,Closed
+GRV0052,15,2026-06-06,English,Roadside waste is causing a bad smell.,Open
+GRV0053,22,2026-06-09,Tamil,பூங்காவில் குடிநீர் வசதி இல்லை.,Open
+GRV0054,29,2026-06-12,Hindi,सड़क किनारे कचरे से दुर्गंध आ रही है।,Closed
+GRV0055,36,2026-06-15,English,There is no drinking water at the public park.,Closed
+GRV0056,43,2026-06-18,Tamil,பொதுக் குழாயில் தொடர்ந்து தண்ணீர் கசிகிறது.,Open
+GRV0057,50,2026-06-21,Hindi,सार्वजनिक पार्क में पीने का पानी उपलब्ध नहीं है।,Open
+GRV0058,7,2026-06-24,English,The public tap is leaking continuously.,Closed
+GRV0059,14,2026-06-27,Tamil,பொது கழிப்பறை சுத்தமாக இல்லை.,Closed
+GRV0060,21,2026-06-30,Hindi,सार्वजनिक नल से लगातार पानी रिस रहा है।,Open
+GRV0061,28,2026-07-03,English,The public toilet is not clean.,Open
+GRV0062,35,2026-07-06,Tamil,கழிவுநீர் சாலையில் வழிந்து ஓடுகிறது.,Closed
+GRV0063,42,2026-07-09,Hindi,सार्वजनिक शौचालय साफ नहीं है।,Closed
+GRV0064,49,2026-07-12,English,Drainage water is overflowing onto the road.,Open
+GRV0065,6,2026-07-15,Tamil,மரக்கிளை நடைபாதையை மறித்துள்ளது.,Open
+GRV0066,13,2026-07-18,Hindi,नाली का पानी सड़क पर बह रहा है।,Closed
+GRV0067,20,2026-07-21,English,A tree branch is blocking the footpath.,Closed
+GRV0068,27,2026-07-24,Tamil,எங்கள் பகுதியில் குடிநீர் விநியோகம் சீராக இல்லை.,Open
+GRV0069,34,2026-07-27,Hindi,पेड़ की एक शाखा फुटपाथ को रोक रही है।,Open
+GRV0070,41,2026-07-30,English,Water supply is irregular in our area.,Closed
+GRV0071,48,2026-08-02,Tamil,சிறிதளவு மழை பெய்தாலும் தெருவில் தண்ணீர் தேங்குகிறது.,Closed
+GRV0072,5,2026-08-05,Hindi,हमारे इलाके में पानी की आपूर्ति नियमित नहीं है।,Open
+GRV0073,12,2026-08-08,English,The street is flooded after a small amount of rain.,Open
+GRV0074,19,2026-08-11,Tamil,பேருந்து நிறுத்தம் அருகே சாலையில் பெரிய பள்ளம் உள்ளது.,Closed
+GRV0075,26,2026-08-14,Hindi,थोड़ी बारिश में ही सड़क पर पानी भर जाता है।,Closed
+GRV0076,33,2026-08-17,English,There is a large pothole near the bus stop.,Open
+GRV0077,40,2026-08-20,Tamil,பள்ளி அருகே தெருநாய்களால் சிரமம் ஏற்படுகிறது.,Open
+GRV0078,47,2026-08-23,Hindi,बस स्टॉप के पास सड़क पर बड़ा गड्ढा है।,Closed
+GRV0079,4,2026-08-26,English,Stray dogs are creating problems near the school.,Closed
+GRV0080,11,2026-08-29,Tamil,கடந்த மூன்று நாட்களாக குப்பைகள் அகற்றப்படவில்லை.,Open
+GRV0081,18,2026-09-01,Hindi,स्कूल के पास आवारा कुत्तों से परेशानी हो रही है।,Open
+GRV0082,25,2026-09-04,English,Garbage has not been collected for three days.,Closed
+GRV0083,32,2026-09-07,Tamil,உடைந்த நடைபாதையை சீரமைக்கவும்.,Closed
+GRV0084,39,2026-09-10,Hindi,तीन दिनों से कचरा नहीं उठाया गया है।,Open
+GRV0085,46,2026-09-13,English,Please repair the broken footpath.,Open
+GRV0086,3,2026-09-16,Tamil,எங்கள் தெருவில் தெருவிளக்குகள் வேலை செய்யவில்லை.,Closed
+GRV0087,10,2026-09-19,Hindi,टूटे हुए फुटपाथ की मरम्मत करें।,Closed
+GRV0088,17,2026-09-22,English,Street lights are not working in our street.,Open
+GRV0089,24,2026-09-25,Tamil,சேதமடைந்த சாலையை சரிசெய்ய வேண்டும்.,Open
+GRV0090,31,2026-09-28,Hindi,हमारी गली की स्ट्रीट लाइटें काम नहीं कर रही हैं।,Closed
+GRV0091,38,2026-10-01,English,The road surface is damaged and needs repair.,Closed
+GRV0092,45,2026-10-04,Tamil,கட்டுமானக் கழிவுகள் சாலையில் கொட்டப்பட்டுள்ளன.,Open
+GRV0093,2,2026-10-07,Hindi,क्षतिग्रस्त सड़क की मरम्मत की जाए।,Open
+GRV0094,9,2026-10-10,English,Construction debris has been left on the road.,Closed
+GRV0095,16,2026-10-13,Tamil,சாலையோர குப்பைகளால் துர்நாற்றம் வீசுகிறது.,Closed
+GRV0096,23,2026-10-16,Hindi,निर्माण का मलबा सड़क पर छोड़ दिया गया है।,Open
+GRV0097,30,2026-10-19,English,Roadside waste is causing a bad smell.,Open
+GRV0098,37,2026-10-22,Tamil,பூங்காவில் குடிநீர் வசதி இல்லை.,Closed
+GRV0099,44,2026-10-25,Hindi,सड़क किनारे कचरे से दुर्गंध आ रही है।,Closed
+GRV0100,1,2026-10-28,English,There is no drinking water at the public park.,Open
+GRV0101,8,2026-10-31,Tamil,பொதுக் குழாயில் தொடர்ந்து தண்ணீர் கசிகிறது.,Open
+GRV0102,15,2026-11-03,Hindi,सार्वजनिक पार्क में पीने का पानी उपलब्ध नहीं है।,Closed
+GRV0103,22,2026-11-06,English,The public tap is leaking continuously.,Closed
+GRV0104,29,2026-11-09,Tamil,பொது கழிப்பறை சுத்தமாக இல்லை.,Open
+GRV0105,36,2026-11-12,Hindi,सार्वजनिक नल से लगातार पानी रिस रहा है।,Open
+GRV0106,43,2026-11-15,English,The public toilet is not clean.,Closed
+GRV0107,50,2026-11-18,Tamil,கழிவுநீர் சாலையில் வழிந்து ஓடுகிறது.,Closed
+GRV0108,7,2026-11-21,Hindi,सार्वजनिक शौचालय साफ नहीं है।,Open
+GRV0109,14,2026-11-24,English,Drainage water is overflowing onto the road.,Open
+GRV0110,21,2026-01-01,Tamil,மரக்கிளை நடைபாதையை மறித்துள்ளது.,Closed
+GRV0111,28,2026-01-04,Hindi,नाली का पानी सड़क पर बह रहा है।,Closed
+GRV0112,35,2026-01-07,English,A tree branch is blocking the footpath.,Open
+GRV0113,42,2026-01-10,Tamil,எங்கள் பகுதியில் குடிநீர் விநியோகம் சீராக இல்லை.,Open
+GRV0114,49,2026-01-13,Hindi,पेड़ की एक शाखा फुटपाथ को रोक रही है।,Closed
+GRV0115,6,2026-01-16,English,Water supply is irregular in our area.,Closed
+GRV0116,13,2026-01-19,Tamil,சிறிதளவு மழை பெய்தாலும் தெருவில் தண்ணீர் தேங்குகிறது.,Open
+GRV0117,20,2026-01-22,Hindi,हमारे इलाके में पानी की आपूर्ति नियमित नहीं है।,Open
+GRV0118,27,2026-01-25,English,The street is flooded after a small amount of rain.,Closed
+GRV0119,34,2026-01-28,Tamil,பேருந்து நிறுத்தம் அருகே சாலையில் பெரிய பள்ளம் உள்ளது.,Closed
+GRV0120,41,2026-01-31,Hindi,थोड़ी बारिश में ही सड़क पर पानी भर जाता है।,Open
+GRV0121,12,2026-11-27,English,A live wire is hanging low from the pole near the bus stop and sparking in the rain.,Open
+GRV0122,33,2026-11-28,Tamil,"தெருவில் மின்கம்பி அறுந்து தரையில் விழுந்து கிடக்கிறது, குழந்தைகள் அருகில் விளையாடுகிறார்கள்.",Open
+GRV0123,5,2026-11-29,Hindi,"सड़क के बीच में मैनहोल का ढक्कन खुला है, कोई भी गिर सकता है।",Open
+GRV0124,27,2026-11-30,English,Open manhole without cover on the school road. Two-wheelers are at risk.,Open
+GRV0125,41,2026-12-01,Hindi,"बिजली के खंभे में करंट आ रहा है, बारिश में छूने से जान का खतरा है।",Open
+GRV0126,18,2026-12-02,Tamil,"பள்ளி அருகே மேன்ஹோல் மூடி திறந்த நிலையில் உள்ளது, உயிருக்கு ஆபத்து.",Open
+GRV0127,9,2026-12-03,English,A tree has fallen across the road with a broken live wire tangled in it.,Open
+GRV0128,36,2026-12-04,Hindi,"Transformer ke paas se bahut tez spark aur dhuan nikal raha hai, bahut khatarnak hai.",Open
+GRV0129,14,2026-12-04,English,There has been no power in our street since last night.,Open
+GRV0130,22,2026-12-05,Tamil,எங்கள் பகுதியில் அடிக்கடி மின்தடை ஏற்படுகிறது.,Open
+GRV0131,45,2026-12-05,Hindi,हमारे मोहल्ले में बिजली का वोल्टेज बहुत कम रहता है।,Closed
+GRV0132,3,2026-12-06,English,The electricity meter box on our lane is broken and the cover is missing.,Open
+GRV0133,29,2026-12-06,Tamil,குழாயில் கலங்கலான தண்ணீர் வருகிறது.,Closed
+GRV0134,7,2026-12-07,Hindi,सुबह के समय नल में पानी बहुत कम आता है।,Open
+GRV0135,38,2026-12-07,English,The water pipeline burst near the market and water is being wasted.,Open
+GRV0136,16,2026-12-08,English,Public dustbins near the temple are overflowing and not cleared.,Open
+GRV0137,24,2026-12-08,Tamil,"தெருவில் கொசுத் தொல்லை அதிகமாக உள்ளது, புகை மருந்து அடிக்கவும்.",Open
+GRV0138,48,2026-12-09,Hindi,सार्वजनिक शौचालय में पानी और सफाई की व्यवस्था नहीं है।,Open
+GRV0139,2,2026-12-09,English,The speed breaker near the hospital is too high and damaged.,Closed
+GRV0140,31,2026-12-10,Tamil,சாலை நடுவில் குழி தோண்டி மூடாமல் விட்டுள்ளனர்.,Open
+GRV0141,11,2026-12-10,Hindi,सड़क पर बनी ज़ेबरा क्रॉसिंग मिट गई है।,Closed
+GRV0142,20,2026-12-10,English,Illegal flex banners have been put up along the main road.,Open
+GRV0143,43,2026-12-11,Tamil,பூங்காவில் குழந்தைகள் விளையாடும் உபகரணங்கள் உடைந்துள்ளன.,Open
+GRV0144,6,2026-12-11,Hindi,Ward office mein meri shikayat par abhi tak koi karwai nahi hui.,Open
+GRV0145,26,2026-12-11,English,Sewage is mixing with the drinking water supply near the school and the water smells bad.,Open
+GRV0146,35,2026-12-12,English,"There is a big pothole on the road and the street light above it is not working, so accidents are happening at night.",Open
+GRV0147,17,2026-12-12,Tamil,"Street light எரியவில்லை, night-ல பயமா இருக்கு.",Open
+GRV0148,39,2026-12-12,Hindi,"Hamare area mein garbage 4 din se nahi utha, bahut badbu aa rahi hai.",Open
+GRV0149,49,2026-12-12,English,"My name is Rajesh Kumar, please call 98765 43210. The water tap near my house is leaking.",Closed
+GRV0150,13,2026-12-12,English,Mr. Anand here (90000 00001). Garbage has not been collected in our lane for a week.,Open
+GRV0151,21,2026-11-26,English,The drain is blocked and mosquitoes are breeding.,Closed
+GRV0152,44,2026-11-26,Tamil,குடிநீர் குழாய் அருகே சாக்கடை நீர் தேங்கியுள்ளது.,Open
+GRV0153,8,2026-11-27,Hindi,"सड़क की बत्तियाँ रात भर जलती रहती हैं, बिजली की बर्बादी हो रही है।",Closed
+GRV0154,19,2026-11-28,English,Footpath tiles are broken and senior citizens are tripping.,Open
+GRV0155,30,2026-11-29,Tamil,குப்பைத் தொட்டி உடைந்து சாலையில் குப்பை சிதறுகிறது.,Closed
+GRV0156,47,2026-11-30,Hindi,पीने के पानी की टंकी की सफाई कई महीनों से नहीं हुई है।,Open
+GRV0157,1,2026-12-01,English,Loud noise from a roadside construction site after 11 pm.,Closed
+GRV0158,25,2026-12-02,English,An electric pole is leaning dangerously after yesterday's storm and may fall on the road.,Open
+GRV0159,32,2026-12-03,Tamil,பாலத்தின் கீழ் சாலை உள்வாங்கி பெரிய பள்ளம் உருவாகியுள்ளது.,Open
+GRV0160,40,2026-12-04,Hindi,गली में खुले तार लटक रहे हैं और बच्चे उनके पास खेलते हैं।,Open
