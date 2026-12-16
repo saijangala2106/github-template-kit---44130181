@@ -25,7 +25,7 @@ ROOT = Path(__file__).parent
 PROMPT_DIR = ROOT / "prompts"
 SAMPLE_CSV = ROOT / "data" / "grievances.csv"
 
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_MODEL = "openai/gpt-oss-120b"
 PROMPT_VERSIONS = ["v1", "v2"]
 
 REQUIRED_COLUMNS = [
